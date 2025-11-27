@@ -1,0 +1,6 @@
+numero,servicio,hora,estado
+T-001,Caja,"26/11/2025, 9:53:18 p.m.","en espera"
+T-002,Ejecutivo,"26/11/2025, 9:53:27 p.m.","en espera"
+T-003,"Otro Servicio","26/11/2025, 9:53:28 p.m.","en espera"
+T-004,Ejecutivo,"26/11/2025, 9:53:29 p.m.","en espera"
+T-005,Caja,"26/11/2025, 9:53:30 p.m.","en espera"
